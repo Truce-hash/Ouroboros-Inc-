@@ -1,6 +1,6 @@
 <div align="center">
 
-![Project Image](Ouroboros-logo_2.png)
+  <img src= "Ouroboros/Ourooboros-Gallery/Ouroboros-logo_2.png" alt="Ouroboros Banner">
 
 </div>
 
@@ -42,11 +42,6 @@ Have a project in mind? Reach out to discuss your idea, goals, timeline, and bud
 - **Email:** Add your email address
 - **GitHub:** [Ouroboros Inc](https://github.com/Truce-hash)
 
-## 📄 License
-
-
-
----
 
 <div align="center">
 
