@@ -44,7 +44,7 @@ Have a project in mind? Reach out to discuss your idea, goals, timeline, and bud
 
 ## 📄 License
 
-Add an appropriate license for this project.
+
 
 ---
 
