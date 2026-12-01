@@ -1,6 +1,6 @@
 <div align="center">
 
-  <img src= "Ouroboros/Ourooboros-Gallery/Ouroboros-logo_2.png" alt="Ouroboros Banner">
+  <img src="Ouroboros%20Inc/Ouroboros's%20Gallery/Ouroboros%20logo_2.png" alt="Ouroboros Banner" width="100"  style="max-width: 100%; height=auto">
 
 </div>
 
