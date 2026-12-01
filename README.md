@@ -1,6 +1,6 @@
 <div align="center">
 
-![Project Image](image.png)
+![Project Image](Ouroboros-logo_2.png)
 
 </div>
 
